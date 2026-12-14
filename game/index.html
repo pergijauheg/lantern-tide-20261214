@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN TIDE — 24 Fish, 6 Piers, 9 Baits, 3 Leviathans</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="840" height="720"></canvas>
+  <aside id="panel">
+    <div id="stats">
+      <span id="stat-coins">🪙 0</span>
+      <span id="stat-caught">🐟 0 caught</span>
+      <span id="stat-creel">🧺 creel 🪙 0</span>
+      <span id="stat-species">📖 0/27 species</span>
+    </div>
+    <h2>📖 LOGBOOK <small>24 fish + 3 leviathans</small></h2>
+    <div id="log-grid"></div>
+    <div id="recent"></div>
+    <div id="feats"></div>
+    <h2>🏪 SHOP <small>gear changes the fight</small></h2>
+    <div id="shop"></div>
+    <div id="shop-actions">
+      <button id="sell-btn">Sell the creel</button>
+      <button id="bait-buy">Buy bait</button>
+    </div>
+    <h2>⚓ PIERS <small>depth + current matter</small></h2>
+    <div id="piers" class="chips"></div>
+    <p id="pier-blurb" class="blurb"></p>
+    <h2>🪱 BAITS <small>the right bait, the right fish</small></h2>
+    <div id="baits" class="chips"></div>
+    <p id="bait-blurb" class="blurb"></p>
+    <p id="help">HOLD <b>Space</b>/mouse: cast + reel · tap on <b>!</b>: hook · release through a <b>SURGE</b> · <b>1–6</b> piers · <b>Q–O</b> baits · <b>S</b> sell</p>
+  </aside>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>

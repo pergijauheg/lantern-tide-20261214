@@ -1,0 +1,78 @@
+/* LANTERN TIDE ledger panel: deep navy, lantern gold, readable at a glance. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #050b1c;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #dbe7f6;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh;
+}
+#wrap {
+  display: flex; width: 1280px; height: 720px;
+  border-radius: 14px; overflow: hidden;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.65), 0 0 0 2px rgba(255,205,120,0.25);
+}
+#game { flex: 0 0 840px; cursor: pointer; }
+#panel {
+  flex: 1; background: linear-gradient(180deg, #0c1834, #081226);
+  padding: 8px 12px; overflow: hidden;
+  border-left: 2px solid rgba(255,205,120,0.3);
+}
+#stats {
+  display: flex; flex-wrap: wrap; gap: 2px 12px;
+  font-weight: 900; font-size: 14.5px; color: #ffe9a8;
+  background: rgba(255,205,120,0.10);
+  border: 1px solid rgba(255,205,120,0.35);
+  border-radius: 10px; padding: 5px 10px; margin-bottom: 5px;
+}
+#stat-caught { color: #a8e6c2; } #stat-creel { color: #9fd0f0; } #stat-species { color: #d9c2ec; }
+h2 {
+  font-size: 14.5px; letter-spacing: 0.06em; color: #ffd98a;
+  margin: 6px 0 3px; display: flex; justify-content: space-between; align-items: baseline;
+}
+h2 small { font-size: 10.5px; color: #8fa8c8; letter-spacing: 0; font-weight: 600; }
+#log-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; }
+.log-cell {
+  background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 7px; text-align: center; padding: 1px 0 0; line-height: 1;
+}
+.log-cell.got { background: rgba(255,205,120,0.13); border-color: rgba(255,205,120,0.4); }
+.log-cell canvas { display: block; margin: 0 auto; width: 36px; height: 17px; }
+.log-cell span { font-size: 10.5px; font-weight: 800; }
+#recent { margin-top: 4px; }
+.recent-row, .recent-empty {
+  display: flex; justify-content: space-between; font-size: 12.5px;
+  padding: 1.5px 8px; background: rgba(255,255,255,0.04); border-radius: 6px; margin-bottom: 3px;
+}
+.recent-empty { color: #8fa8c8; font-style: italic; justify-content: center; }
+#feats { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 3px; }
+.feat {
+  font-size: 10px; font-weight: 700; color: #7186a4;
+  border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 1px 7px;
+}
+.feat.done { color: #ffd98a; border-color: rgba(255,205,120,0.55); background: rgba(255,205,120,0.12); }
+.shop-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.045); border-radius: 8px; padding: 2.5px 8px 2.5px 10px; margin-bottom: 3px;
+}
+.shop-info b { font-size: 13.5px; }
+.shop-info small { display: inline; margin-left: 6px; font-size: 10px; color: #8fa8c8; }
+.pips { color: #ffd35e; font-size: 12px; letter-spacing: 2px; }
+button {
+  font: inherit; font-weight: 800; font-size: 12.5px; cursor: pointer;
+  background: linear-gradient(180deg, #2c4a78, #1d3458); color: #eaf2ff;
+  border: 1px solid rgba(160,195,240,0.5); border-radius: 8px; padding: 4px 10px;
+}
+button:hover:not(:disabled) { background: linear-gradient(180deg, #38609a, #26456f); }
+button:disabled { opacity: 0.42; cursor: default; }
+#shop-actions { display: flex; gap: 6px; margin-top: 4px; }
+#sell-btn { flex: 1.2; background: linear-gradient(180deg, #b87828, #8a5a1a); border-color: #ffd98a; color: #fff6e0; }
+#bait-buy { flex: 1; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { font-size: 11px; padding: 3px 7px; border-radius: 16px; line-height: 1.15; }
+.chip small { display: inline; margin-left: 3px; font-size: 10px; color: #ffd98a; font-weight: 800; }
+.chip.sel { background: linear-gradient(180deg, #b87828, #8a5a1a); border-color: #ffd98a; color: #fff6e0; }
+.chip.locked { opacity: 0.75; }
+.blurb { font-size: 11px; color: #9db4d2; margin-top: 3px; min-height: 13px; }
+#help { font-size: 10.5px; color: #7186a4; margin-top: 5px; line-height: 1.35; }
+#help b { color: #c9d9ee; }
